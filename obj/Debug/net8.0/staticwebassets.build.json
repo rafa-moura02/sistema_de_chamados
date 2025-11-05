@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "diWKT7F3EahiHtb5BjVn44dYndBzID/cPMrezWHrzko=",
+  "Source": "ChamadosApi",
+  "BasePath": "_content/ChamadosApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ChamadosApi\\wwwroot",
+      "Source": "ChamadosApi",
+      "ContentRoot": "C:\\Users\\Gabriel\\Downloads\\ChamadosApi\\ChamadosApi\\wwwroot\\",
+      "BasePath": "_content/ChamadosApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Gabriel\\Downloads\\ChamadosApi\\ChamadosApi\\wwwroot\\index.html",
+      "SourceId": "ChamadosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Gabriel\\Downloads\\ChamadosApi\\ChamadosApi\\wwwroot\\",
+      "BasePath": "_content/ChamadosApi",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\Gabriel\\Downloads\\ChamadosApi\\ChamadosApi\\wwwroot\\script.js",
+      "SourceId": "ChamadosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Gabriel\\Downloads\\ChamadosApi\\ChamadosApi\\wwwroot\\",
+      "BasePath": "_content/ChamadosApi",
+      "RelativePath": "script.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\Gabriel\\Downloads\\ChamadosApi\\ChamadosApi\\wwwroot\\style.css",
+      "SourceId": "ChamadosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Gabriel\\Downloads\\ChamadosApi\\ChamadosApi\\wwwroot\\",
+      "BasePath": "_content/ChamadosApi",
+      "RelativePath": "style.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    }
+  ]
+}

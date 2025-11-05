@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Chamados - CRUD</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <h1>Sistema de Gestão de Chamados 🛠️</h1>
+        
+        <div class="search-bar">
+            <h4>Busca por ID</h4>
+            <input type="number" id="searchId" placeholder="Número do Chamado" min="1">
+            <button onclick="searchChamadoById()">Buscar</button>
+            <div id="searchResult">
+                </div>
+        </div>
+    </div>
+    
+    <div id="message"></div>
+
+    <h2>Cadastrar Novo Chamado</h2>
+    <form id="chamadoForm">
+        <label for="titulo">Título do Chamado:</label>
+        <input type="text" id="titulo" name="Titulo" required>
+
+        <label for="descricao">Descrição:</label>
+        <textarea id="descricao" name="Descricao" rows="4" required></textarea>
+
+        <button type="submit" id="submitButton">Registrar Chamado</button>
+    </form>
+</div>
+
+<div class="container">
+    <h2>Chamados Abertos/Em Andamento</h2>
+    <table id="chamadosTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Título</th>
+                <th>Status</th>
+                <th>Aberto em</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+</div>
+
+<div id="editModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:100;">
+    <div style="background:white; margin:10% auto; padding:20px; border-radius:8px; width:80%; max-width:400px;">
+        <h3>Editar Chamado</h3>
+        <input type="hidden" id="editId">
+        <label for="editTitulo">Título:</label>
+        <input type="text" id="editTitulo">
+        <label for="editDescricao">Descrição:</label>
+        <textarea id="editDescricao" rows="3"></textarea>
+        <label for="editStatus">Status:</label>
+        <select id="editStatus">
+            <option value="Aberto">Aberto</option>
+            <option value="Em Andamento">Em Andamento</option>
+            <option value="Fechado">Fechado</option>
+        </select>
+        <button onclick="updateChamado()">Salvar</button>
+        <button style="background-color:#95a5a6;" onclick="document.getElementById('editModal').style.display='none'">Cancelar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
